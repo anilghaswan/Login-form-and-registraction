@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>card</title>
+    <link rel="stylesheet" href="card-second.css" />
+  </head>
+  <body>
+    <h4 class="h4" onclick="visible()">Cardes</h4>
+    <div class="contioner">
+      <div class="card-box">
+        <div class="image">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt0j-U1QPq0h0n7zdbvYb5dhpsBzS4UzSveQ&s"
+          />
+        </div>
+        <button class="button-first">Technology</button>
+        <h2>What's New in 2025 Tech</h2>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit
+          numquam assumenda illum corporis nesciunt autem neque ipsam modi.
+        </p>
+        <div class="fotter">
+          <div class="fotter-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEVrOHAePo-kXtzd1lq2BcQ1DHempaBUQfRA&s"
+            />
+          </div>
+          <div class="text">
+            <span>Jane Doae</span>
+            <br />
+            <a href="">5h ago</a>
+          </div>
+        </div>
+      </div>
+      <div class="card-box">
+        <div class="image">
+          <img
+            src="https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg"
+          />
+        </div>
+        <button class="button-second">Food</button>
+        <h2>Delicious Food</h2>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit
+          numquam assumenda illum corporis nesciunt autem neque ipsam modi.
+        </p>
+        <div class="fotter">
+          <div class="fotter-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEVrOHAePo-kXtzd1lq2BcQ1DHempaBUQfRA&s"
+            />
+          </div>
+          <div class="text">
+            <span>Jone Doae</span>
+            <br />
+            <a href="">Yestarday</a>
+          </div>
+        </div>
+      </div>
+      <div class="card-box">
+        <div class="image">
+          <img
+            src="https://images.pexels.com/photos/3075464/pexels-photo-3075464.jpeg"
+          />
+        </div>
+        <button class="button-third">Automobile</button>
+        <h2>Race To Your Heart Content</h2>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit
+          numquam assumenda illum corporis nesciunt autem neque ipsam modi.
+        </p>
+        <div class="fotter">
+          <div class="fotter-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEVrOHAePo-kXtzd1lq2BcQ1DHempaBUQfRA&s"
+            />
+          </div>
+          <div class="text">
+            <span>Jhon Doae</span>
+            <a href="">3d ago</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      let h4 = document.querySelector(".h4");
+      let cardBoxes = document.querySelectorAll(".card-box");
+
+      function visible() {
+        cardBoxes.forEach((cardbox) => {
+          if (
+            cardbox.style.display === "none" ||
+            cardbox.style.display === ""
+          ) {
+            cardbox.style.display = "block";
+          } else {
+            cardbox.style.display = "none";
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
